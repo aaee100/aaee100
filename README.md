@@ -30,7 +30,7 @@ A desktop application for cleaning and standardizing CSV files.
 
 **Technologies:** Python, Tkinter, Pandas, Regular Expressions
 
-[View Repository](YOUR_CSV_DATA_CLEANER_LINK)
+[View Repository](csv-data-cleaner-python)
 
 ### 2. Expense Tracker
 A desktop application for recording expenses and analyzing spending.
