@@ -43,7 +43,7 @@ A desktop application for recording expenses and analyzing spending.
 
 **Technologies:** Python, Tkinter, Pandas, JSON
 
-[View Repository](YOUR_EXPENSE_TRACKER_LINK)
+[View Repository](https://github.com/aaee100/expense-tracker-python)
 
 ### 3. Habit Tracker
 A desktop application for recording habits and reviewing progress.
@@ -56,7 +56,7 @@ A desktop application for recording habits and reviewing progress.
 
 **Technologies:** Python, Tkinter, Pandas, Matplotlib, Seaborn
 
-[View Repository](YOUR_HABIT_TRACKER_LINK)
+[View Repository](https://github.com/aaee100/habit-tracker-python)
 
 ### 4. Notes + Tags App
 An offline note-management application.
@@ -70,7 +70,7 @@ An offline note-management application.
 
 **Technologies:** Python, Tkinter, JSON, pathlib, UUID
 
-[View Repository](YOUR_NOTES_TAGS_APP_LINK)
+[View Repository](https://github.com/aaee100/notes-tags-app-python)
 
 ### 5. Password Generator
 A desktop application for generating multiple random passwords.
@@ -83,7 +83,7 @@ A desktop application for generating multiple random passwords.
 
 **Technologies:** Python, Tkinter, secrets
 
-[View Repository](YOUR_PASSWORD_GENERATOR_LINK)
+[View Repository](https://github.com/aaee100/password-generator-python)
 
 ### 6. Password Manager
 An educational desktop application for managing sample website login records.
@@ -98,7 +98,7 @@ An educational desktop application for managing sample website login records.
 
 **Security note:** This project uses reversible obfuscation, not encryption. It is for educational purposes only and must not be used to store real passwords.
 
-[View Repository](YOUR_PASSWORD_MANAGER_LINK)
+[View Repository](https://github.com/aaee100/password-manager-python)
 
 ### 7. Text Analyzer
 A desktop application for analyzing text files.
@@ -111,7 +111,7 @@ A desktop application for analyzing text files.
 
 **Technologies:** Python, Tkinter, Counter, pathlib, Regular Expressions
 
-[View Repository](YOUR_TEXT_ANALYZER_LINK)
+[View Repository](https://github.com/aaee100/text-analyzer-python)
 
 ## Technical Writing
 
