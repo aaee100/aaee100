@@ -45,7 +45,7 @@ A desktop application for analyzing text files.
 
 **Technologies:** Python, Tkinter, Counter, pathlib, Regular Expressions
 
-[View Repository](https:/aaee100/github.com//text-analyzer-python)
+[View Repository](https:/aaee100/github.com/text-analyzer-python)
 
 ---
 
