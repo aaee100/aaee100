@@ -19,7 +19,9 @@ My current learning direction is **AI Automation with Python**, supported by **T
 
 ## Featured Projects
 
-### 1. CSV Data Cleaner
+### 📊 1. Data Processing & Analysis
+
+#### CSV Data Cleaner
 A desktop application for cleaning and standardizing CSV files.
 
 - Removes unnecessary whitespace.
@@ -32,7 +34,24 @@ A desktop application for cleaning and standardizing CSV files.
 
 [View Repository](https://github.com/aaee100/csv-data-cleaner-python)
 
-### 2. Expense Tracker
+#### Text Analyzer
+A desktop application for analyzing text files.
+
+- Count words, lines, and characters.
+- Identify frequently occurring words.
+- Exclude default and custom stopwords.
+- Display the most common terms.
+- Support multiple text encodings.
+
+**Technologies:** Python, Tkinter, Counter, pathlib, Regular Expressions
+
+[View Repository](https:/aaee100/github.com//text-analyzer-python)
+
+---
+
+### 🖥️ 2. Productivity & Desktop Applications
+
+#### Expense Tracker
 A desktop application for recording expenses and analyzing spending.
 
 - Add and organize expenses.
@@ -45,7 +64,7 @@ A desktop application for recording expenses and analyzing spending.
 
 [View Repository](https://github.com/aaee100/expense-tracker-python)
 
-### 3. Habit Tracker
+#### Habit Tracker
 A desktop application for recording habits and reviewing progress.
 
 - Record completed and missed habits.
@@ -58,7 +77,7 @@ A desktop application for recording habits and reviewing progress.
 
 [View Repository](https://github.com/aaee100/habit-tracker-python)
 
-### 4. Notes + Tags App
+#### Notes + Tags App
 An offline note-management application.
 
 - Create, edit, and delete notes.
@@ -72,7 +91,11 @@ An offline note-management application.
 
 [View Repository](https://github.com/aaee100/notes-tags-app-python)
 
-### 5. Password Generator
+---
+
+### 🔐 3. Security & Utility Tools
+
+#### Password Generator
 A desktop application for generating multiple random passwords.
 
 - Choose password length and quantity.
@@ -85,7 +108,7 @@ A desktop application for generating multiple random passwords.
 
 [View Repository](https://github.com/aaee100/password-generator-python)
 
-### 6. Password Manager
+#### Password Manager
 An educational desktop application for managing sample website login records.
 
 - Add and view records.
@@ -99,19 +122,6 @@ An educational desktop application for managing sample website login records.
 **Security note:** This project uses reversible obfuscation, not encryption. It is for educational purposes only and must not be used to store real passwords.
 
 [View Repository](https://github.com/aaee100/password-manager-python)
-
-### 7. Text Analyzer
-A desktop application for analyzing text files.
-
-- Count words, lines, and characters.
-- Identify frequently occurring words.
-- Exclude default and custom stopwords.
-- Display the most common terms.
-- Support multiple text encodings.
-
-**Technologies:** Python, Tkinter, Counter, pathlib, Regular Expressions
-
-[View Repository](https://github.com/aaee100/text-analyzer-python)
 
 ## Technical Writing
 
